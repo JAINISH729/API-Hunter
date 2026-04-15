@@ -25,14 +25,17 @@ JSON Response
 📁 Note: Place your images inside a folder like /assets in your project.
 
 🖥️ Full Website View:
-<img width="1920" height="653" alt="website view" src="https://github.com/user-attachments/assets/bbe728a9-fc99-4e06-b0ae-99bf2f012136" />
+
+<img width="1920" height="653" alt="website view" src="https://github.com/user-attachments/assets/f90ed8bb-87fb-485b-aa3d-3e92498603a5" />
 
 🔍 API Input Screen:
-<img width="1920" height="653" alt="apienter" src="https://github.com/user-attachments/assets/61db67d3-40fb-431c-9df0-d6faaeca2eed" />
+<img width="1920" height="653" alt="apienter" src="https://github.com/user-attachments/assets/92370723-44d3-4d44-b0d7-988e40b4ab7f" />
 
 📤 POST API Response:
-<img width="1920" height="653" alt="post" src="https://github.com/user-attachments/assets/8a4e1681-c727-48e4-93e7-c9e786980304" />
+<img width="1920" height="653" alt="post" src="https://github.com/user-attachments/assets/37c98ea9-1534-4b7a-9542-a88c9fb5cf65" />
+
 
 📥 GET API Response:
-<img width="1905" height="4084" alt="get" src="https://github.com/user-attachments/assets/6482d34b-9325-481b-a865-486839927dbe" />
+<img width="1905" height="4084" alt="get" src="https://github.com/user-attachments/assets/7a5317ac-1abc-45c2-a05b-40aac42a4ffb" />
+
 
